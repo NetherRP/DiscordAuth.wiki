@@ -99,7 +99,7 @@ other:
 
 ### mysql
 
-Gestion des paramètres de base de donnée
+_Gestion des paramètres de base de donnée_
 
 Paramètres:
 
@@ -114,7 +114,7 @@ Paramètres:
 
 ### discord
 
-Gestion des paramètres en relation avec Discord
+_Gestion des paramètres en relation avec Discord_
 
 Paramètres:
 
@@ -137,7 +137,7 @@ Paramètres:
 
 ### encryption
 
-Gestion du chiffrement dans la base de donnée
+_Gestion du chiffrement dans la base de donnée_
 
 Paramètres:
 
@@ -150,7 +150,7 @@ Paramètres:
 
 ### spawnpoint
 
-Gestion du point d'apparition dans le monde Minecraft
+_Gestion du point d'apparition dans le monde Minecraft_
 
 Paramètres:
 
@@ -172,7 +172,7 @@ Paramètres:
 
 ### other
 
-Autres paramètres du plugin
+_Autres paramètres du plugin_
 
 Paramètres:
 
