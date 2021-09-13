@@ -104,7 +104,7 @@ _Gestion des paramètres de base de donnée_
 Paramètres:
 
 - **enable:** Active ou désactive l'utilisation de MySQL, si MySQL n'est pas utilisé, le plugin utilisera SQLite
-- **host:** Ip de votre hébergeur de base de donnée
+- **host:** IP de votre hébergeur de base de donnée
 - **port:** Port de votre hébergeur de base de donnée
 - **user:** Nom d'utilisateur de votre base de donnée
 - **password:** Mot de passe d'un utilisateur de votre base de donnée
@@ -122,11 +122,11 @@ Paramètres:
 - **only_safety:** Cette option désactive l'utilisation du bot, peut être pratique pour un serveur utilisant Bungeecord
 - **guild_id:** Identifiant de votre serveur Discord
 - **message_id:** Identifiant du message Discord auquel les utilisateurs doivent réagir pour créer leur compte
-- **channel_id:** Identifiant du channel Discord que le bot utilisera pour poster des messages et syncroniser le chat
+- **channel_id:** Identifiant du channel Discord que le bot utilisera pour poster des messages et synchroniser le chat
 - **reaction_name:** Code de la réaction nécessaire au message (cf. message_id)
 - **enable_connection_message:** Envoie un message sur le channel principal pour prévenir qu'un joueur s'est connecté
-- **enable_shared_chat:** Activer cette option permettra de recevoir les messages envoyé sur Minecraft sur le channel principal, et vice-versa
-- **send_message_to_unregister_users:** Envoie automatiquement un message à tous les utilisateurs ayant réagi au message requis les informant qu'ils peuvent créer leurs compte
+- **enable_shared_chat:** Activer cette option permettra de recevoir les messages envoyés sur Minecraft sur le channel principal, et vice-versa
+- **send_message_to_unregister_users:** Envoie automatiquement un message à tous les utilisateurs ayant réagi au message requis les informant qu'ils peuvent créer leurs comptes
 - **send_advancements:** Envoie un message sur le channel principal lorsqu'un joueur obtient un suuccès
 - **send_death_messages:** Envoie un message sur le channel principal lorsqu'un joueur meurt
 - **logo:** Si activé, ajoute un logo dans les messages envoyé en MP sur Discord
@@ -154,11 +154,11 @@ _Gestion du point d'apparition dans le monde Minecraft_
 
 Paramètres:
 
-- **first_time_tp:** Si activé, téléporte le joueur au point d'apparition défini uniquement lors de sa première connection au monde
+- **first_time_tp:** Si activé, téléporte le joueur au point d'apparition défini uniquement lors de sa première connexion au monde
 - **tp_on_login:** Si activé, téléporte le joueur au point d'apparition défini dès sa connexion au serveur
-- **respawn:** Gère les paramètres de réaparition
+- **respawn:** Gère les paramètres de réapparition
   - **enable:** Si activé, téléporte le joueur au point d'apparition défini à sa mort
-  - **even_with_bed:** Si activé, téléporte le joueur au point d'apparition défini à sa mort, même si il possède un point de réaparition accessible
+  - **even_with_bed:** Si activé, téléporte le joueur au point d'apparition défini à sa mort, même si il possède un point de réapparition accessible
 - **infos:** Informations sur le point d'apparition
   - **world_name:** Nom du monde Minecraft
   - **x:** Coordonné X du monde Minecraft
