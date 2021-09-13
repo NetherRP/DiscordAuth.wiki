@@ -1,6 +1,6 @@
 # Wiki 2.0
 
-Home/Menu
+[Home / Menu](https://github.com/Xen0Xys/DiscordAuth/wiki#20)
 
 * English:
   * Summary
