@@ -13,4 +13,4 @@
   * Créer un bot Discord
   * Configurer Discord
   * Installer le plugin
-  * Configurer le plugin
+  * [Configurer le plugin](https://github.com/Xen0Xys/DiscordAuth/wiki/Configurer-le-plugin)
